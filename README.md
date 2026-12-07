@@ -72,7 +72,7 @@ Bird (formerly MessageBird) is an omnichannel customer communications platform o
 
 Everything profiled for Bird is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bird/](https://apis.io/providers/bird/)** — or go straight to one of the APIs or properties below.
 
-### APIs (65)
+### APIs (85)
 
 - [Bird Customer Data API](https://apis.io/apis/bird/bird-customer-data-api/) — Sync customer data from multiple sources in real time to build a 360-degree customer view. Manage contacts, lists, segmentation, and profile enrichment…
 - [Bird Phone Numbers API](https://apis.io/apis/bird/bird-phone-numbers-api/) — Search, purchase, and manage phone numbers inventory programmatically. Supports number search by country and capability, number porting, and inventory…
@@ -137,6 +137,26 @@ Everything profiled for Bird is published on APIs.io rather than in this reposit
 - [Bird Whatsapp Stats API](https://apis.io/apis/bird/bird-whatsapp-stats-api/) — WhatsApp analytics, including daily and hourly delivery statistics and a KPI summary.
 - [Bird Whatsapp Templates API](https://apis.io/apis/bird/bird-whatsapp-templates-api/) — Browse the WhatsApp message templates available to your workspace, approved by Meta and ready to send.
 - [Bird Workspaces API](https://apis.io/apis/bird/bird-workspaces-api/) — Workspace management.
+- [Bird Amb Business Accounts API](https://apis.io/apis/bird/bird-amb-business-accounts-api/) — The Apple Messages for Business brand record your workspace sends as, its approval state, and the channel settings and landing page Apple requires.
+- [Bird Amb Conversations API](https://apis.io/apis/bird/bird-amb-conversations-api/) — The conversations customers opened with your business: their messages, who is working each one, and the labels and read state an operator sets.
+- [Bird Amb Messages API](https://apis.io/apis/bird/bird-amb-messages-api/) — Send Apple Messages for Business messages into a conversation a customer opened, and read the messages your workspace sent and received, including their…
+- [Bird Amb Routing Rules API](https://apis.io/apis/bird/bird-amb-routing-rules-api/) — Rules that put a new conversation in a queue, matched on the entry point's group and intent.
+- [Bird Amb Stats API](https://apis.io/apis/bird/bird-amb-stats-api/) — Apple Messages for Business analytics: outbound and inbound volume, conversation activity, processing latency, and first response time.
+- [Bird Amb Suppressions API](https://apis.io/apis/bird/bird-amb-suppressions-api/) — Customers who have opted out of messages from one of your Apple Messages for Business brands.
+- [Bird Amb Templates API](https://apis.io/apis/bird/bird-amb-templates-api/) — Create and publish multilingual workspace Apple Messages templates and browse built-in templates. Published workspace versions preserve their language…
+- [Bird Asset Folders API](https://apis.io/apis/bird/bird-asset-folders-api/) — Organize the media library into folders. Folders are never part of an asset's URL, so rearranging them never breaks a message that already embeds one.
+- [Bird Assets API](https://apis.io/apis/bird/bird-assets-api/) — Upload an image once and get a permanent public URL for it, ready to embed in email.
+- [Bird Esim Offers API](https://apis.io/apis/bird/bird-esim-offers-api/) — Prepaid travel eSIM offers. Commercial terms (allowance, validity, pricing) over a coverage zone.
+- [Bird Esim Zones API](https://apis.io/apis/bird/bird-esim-zones-api/) — eSIM coverage zones. The country footprints offers sell, each maintained in one place.
+- [Bird Esims API](https://apis.io/apis/bird/bird-esims-api/) — Prepaid travel eSIMs. Order, install, top up, and manage data connectivity for travelers.
+- [Bird Voice Destinations API](https://apis.io/apis/bird/bird-voice-destinations-api/) — Manage the allowlist of destination countries your workspace may place Voice calls to. List every supported country with its enabled setting, and enable or…
+- [Bird Voice Legs API](https://apis.io/apis/bird/bird-voice-legs-api/) — Call records (CDR) for the workspace, in flight and completed.
+- [Bird Voice Numbers API](https://apis.io/apis/bird/bird-voice-numbers-api/) — Every phone number your workspace can use for voice, in one list: the voice-capable numbers you hold, and the caller IDs you registered.
+- [Bird Voice Trunks API](https://apis.io/apis/bird/bird-voice-trunks-api/) — SIP trunk management for trunks, IP allowlist entries, digest credentials, inbound gateways, and the numbers a trunk answers.
+- [Bird Voice Verified Numbers API](https://apis.io/apis/bird/bird-voice-verified-numbers-api/) — Register phone numbers and verify ownership before presenting them as the outbound caller ID.
+- [Bird Whatsapp Agent Notifications API](https://apis.io/apis/bird/bird-whatsapp-agent-notifications-api/) — The notifications you send a WhatsApp agent about one contact: something that happened in your systems that the agent may write to them about, and what came…
+- [Bird Whatsapp Groups API](https://apis.io/apis/bird/bird-whatsapp-groups-api/) — WhatsApp groups your business creates and administers: their invite links, who is in them, and the requests to join them.
+- [Bird Whatsapp Suppressions API](https://apis.io/apis/bird/bird-whatsapp-suppressions-api/) — WhatsApp suppression list management.
 - [Bird Language Detection API](https://apis.io/apis/bird/bird-language-detection-api/) — Language detection operations.
 - [Bird Named Entity Recognition API](https://apis.io/apis/bird/bird-named-entity-recognition-api/) — Named entity recognition operations.
 
@@ -144,10 +164,11 @@ Everything profiled for Bird is published on APIs.io rather than in this reposit
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (2)
+#### AsyncAPI (3)
 
 Event-driven and webhook contracts.
 
+- [Bird Webhooks](https://apis.io/asyncapis/bird/bird-webhooks/)
 - [Messagebird Bird Webhooks](https://apis.io/asyncapis/bird/messagebird-bird-webhooks/)
 - [MessageBird Conversations Events](https://apis.io/asyncapis/bird/messagebird-conversations-asyncapi/)
 
@@ -171,12 +192,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Bird Agentic Access](https://apis.io/agentic-access/bird/bird-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (178)
 
 The data models the API reads and writes.
 
+- [Audience](https://apis.io/schemas/bird/bird-audience/)
+- [AudienceContactsAddRequest](https://apis.io/schemas/bird/bird-audience-contacts-add-request/)
+- [AudienceContactsRemoveRequest](https://apis.io/schemas/bird/bird-audience-contacts-remove-request/)
+- [AudienceCreateRequest](https://apis.io/schemas/bird/bird-audience-create-request/)
+- [AudienceMembershipStatisticsResponse](https://apis.io/schemas/bird/bird-audience-membership-statistics-response/)
+- [AudienceUpdateRequest](https://apis.io/schemas/bird/bird-audience-update-request/)
+- [AvailableNumber](https://apis.io/schemas/bird/bird-available-number/)
+- [AvailableNumberList](https://apis.io/schemas/bird/bird-available-number-list/)
+- [Balance](https://apis.io/schemas/bird/bird-balance/)
+- [CallCreate](https://apis.io/schemas/bird/bird-call-create/)
+- [CallFlowCreate](https://apis.io/schemas/bird/bird-call-flow-create/)
+- [CallFlowList](https://apis.io/schemas/bird/bird-call-flow-list/)
+- [CallFlowResponse](https://apis.io/schemas/bird/bird-call-flow-response/)
+- [CallList](https://apis.io/schemas/bird/bird-call-list/)
+- [CallResponse](https://apis.io/schemas/bird/bird-call-response/)
+- [Channel](https://apis.io/schemas/bird/bird-channel/)
+- [ChannelList](https://apis.io/schemas/bird/bird-channel-list/)
 - [BirdContact](https://apis.io/schemas/bird/bird-contact/)
-- [BirdMessage](https://apis.io/schemas/bird/bird-message/)
+- [Contact_2](https://apis.io/schemas/bird/bird-contact-2/)
+- [ContactCreate](https://apis.io/schemas/bird/bird-contact-create/)
+- [ContactCreateRequest](https://apis.io/schemas/bird/bird-contact-create-request/)
+- [ContactList](https://apis.io/schemas/bird/bird-contact-list/)
+- [ContactList_2](https://apis.io/schemas/bird/bird-contact-list-2/)
+- [ContactProperty](https://apis.io/schemas/bird/bird-contact-property/)
+- [ContactPropertyCreateRequest](https://apis.io/schemas/bird/bird-contact-property-create-request/)
+- …and 153 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -215,17 +260,43 @@ Postman and Open Collection request collections.
 - [Bird Channels Numbers API](https://apis.io/collections/bird/open-bird-numbers-api/)
 - [Bird FAQ SMS Messaging API](https://apis.io/collections/bird/open-bird-sms-messaging-api/)
 
-#### Overlays (1)
+#### Overlays (81)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Messagebird Bird Api Overlay](https://apis.io/overlays/bird/messagebird-bird-api-overlay/)
+- [Bird Amb Business Accounts Api Phrasing Overlay](https://apis.io/overlays/bird/bird-amb-business-accounts-api-phrasing-overlay/)
+- [Bird Amb Conversations Api Phrasing Overlay](https://apis.io/overlays/bird/bird-amb-conversations-api-phrasing-overlay/)
+- [Bird Amb Messages Api Phrasing Overlay](https://apis.io/overlays/bird/bird-amb-messages-api-phrasing-overlay/)
+- [Bird Amb Routing Rules Api Phrasing Overlay](https://apis.io/overlays/bird/bird-amb-routing-rules-api-phrasing-overlay/)
+- [Bird Amb Stats Api Phrasing Overlay](https://apis.io/overlays/bird/bird-amb-stats-api-phrasing-overlay/)
+- [Bird Amb Suppressions Api Phrasing Overlay](https://apis.io/overlays/bird/bird-amb-suppressions-api-phrasing-overlay/)
+- [Bird Amb Templates Api Phrasing Overlay](https://apis.io/overlays/bird/bird-amb-templates-api-phrasing-overlay/)
+- [Bird Asset Folders Api Phrasing Overlay](https://apis.io/overlays/bird/bird-asset-folders-api-phrasing-overlay/)
+- [Bird Assets Api Phrasing Overlay](https://apis.io/overlays/bird/bird-assets-api-phrasing-overlay/)
+- [Bird Available Numbers Api Phrasing Overlay](https://apis.io/overlays/bird/bird-available-numbers-api-phrasing-overlay/)
+- [Bird Balance Api Phrasing Overlay](https://apis.io/overlays/bird/bird-balance-api-phrasing-overlay/)
+- [Bird Call Flows Api Phrasing Overlay](https://apis.io/overlays/bird/bird-call-flows-api-phrasing-overlay/)
+- [Bird Calls Api Phrasing Overlay](https://apis.io/overlays/bird/bird-calls-api-phrasing-overlay/)
+- [Bird Channels Api Phrasing Overlay](https://apis.io/overlays/bird/bird-channels-api-phrasing-overlay/)
+- [Bird Contacts Api Phrasing Overlay](https://apis.io/overlays/bird/bird-contacts-api-phrasing-overlay/)
+- [Bird Conversations Api Phrasing Overlay](https://apis.io/overlays/bird/bird-conversations-api-phrasing-overlay/)
+- [Bird Docs Api Phrasing Overlay](https://apis.io/overlays/bird/bird-docs-api-phrasing-overlay/)
+- [Bird Domains Api Phrasing Overlay](https://apis.io/overlays/bird/bird-domains-api-phrasing-overlay/)
+- [Bird Email Audiences Api Phrasing Overlay](https://apis.io/overlays/bird/bird-email-audiences-api-phrasing-overlay/)
+- [Bird Email Broadcasts Api Phrasing Overlay](https://apis.io/overlays/bird/bird-email-broadcasts-api-phrasing-overlay/)
+- [Bird Email Competitive Api Phrasing Overlay](https://apis.io/overlays/bird/bird-email-competitive-api-phrasing-overlay/)
+- [Bird Email Contacts Api Phrasing Overlay](https://apis.io/overlays/bird/bird-email-contacts-api-phrasing-overlay/)
+- [Bird Email Inbound Addresses Api Phrasing Overlay](https://apis.io/overlays/bird/bird-email-inbound-addresses-api-phrasing-overlay/)
+- [Bird Email Inbound Messages Api Phrasing Overlay](https://apis.io/overlays/bird/bird-email-inbound-messages-api-phrasing-overlay/)
+- [Bird Email Inbound Routes Api Phrasing Overlay](https://apis.io/overlays/bird/bird-email-inbound-routes-api-phrasing-overlay/)
+- …and 56 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Bird — jsonschema rules](https://apis.io/rules/bird/bird-jsonschema-spectral-rules/)
+- [Bird API Rules](https://apis.io/rules/bird/bird-rules/)
 
 #### Security (4)
 
@@ -260,9 +331,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://bird.com)
 - [Documentation](https://docs.bird.com/api)
+- [Getting started](https://bird.com/docs/get-started/send-your-first-email)
 - [API reference](https://bird.com/docs/api)
 - [Pricing](https://bird.com/en-us/pricing)
+- [Support](https://bird.com/help)
+- [Changelog](https://bird.com/changelog)
 - [Blog](https://bird.com/blog)
+- [Security](https://bird.com/enterprise/security)
+- [Compliance](https://bird.com/trust)
+- [Privacy policy](https://bird.com/legal/privacy)
 - [GitHub](https://github.com/messagebird)
 - [Status](https://status.bird.com)
 
