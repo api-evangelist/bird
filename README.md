@@ -72,7 +72,7 @@ Bird (formerly MessageBird) is an omnichannel customer communications platform o
 
 Everything profiled for Bird is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bird/](https://apis.io/providers/bird/)** — or go straight to one of the APIs or properties below.
 
-### APIs (85)
+### APIs (99)
 
 - [Bird Customer Data API](https://apis.io/apis/bird/bird-customer-data-api/) — Sync customer data from multiple sources in real time to build a 360-degree customer view. Manage contacts, lists, segmentation, and profile enrichment…
 - [Bird Phone Numbers API](https://apis.io/apis/bird/bird-phone-numbers-api/) — Search, purchase, and manage phone numbers inventory programmatically. Supports number search by country and capability, number porting, and inventory…
@@ -157,6 +157,20 @@ Everything profiled for Bird is published on APIs.io rather than in this reposit
 - [Bird Whatsapp Agent Notifications API](https://apis.io/apis/bird/bird-whatsapp-agent-notifications-api/) — The notifications you send a WhatsApp agent about one contact: something that happened in your systems that the agent may write to them about, and what came…
 - [Bird Whatsapp Groups API](https://apis.io/apis/bird/bird-whatsapp-groups-api/) — WhatsApp groups your business creates and administers: their invite links, who is in them, and the requests to join them.
 - [Bird Whatsapp Suppressions API](https://apis.io/apis/bird/bird-whatsapp-suppressions-api/) — WhatsApp suppression list management.
+- [Bird Access Restrictions API](https://apis.io/apis/bird/bird-access-restrictions-api/) — Rules that restrict customer access by IP address or CIDR range.
+- [Bird Asset Uploads API](https://apis.io/apis/bird/bird-asset-uploads-api/) — Upload media through temporary file-transfer instructions, then publish it in the media library.
+- [Bird Attachments API](https://apis.io/apis/bird/bird-attachments-api/) — Upload the supporting documents submitted with an SMS registration: 10DLC campaign evidence or toll-free verification opt-in screenshots.
+- [Bird Billing API](https://apis.io/apis/bird/bird-billing-api/) — Billing plans, prices, and subscriptions.
+- [Bird Compliance API](https://apis.io/apis/bird/bird-compliance-api/) — Registration requirements for regulated sending programs, the submissions you make against them, and the supporting documents you upload as evidence.
+- [Bird Email Blocks API](https://apis.io/apis/bird/bird-email-blocks-api/) — Author reusable email sections, manage their exact-language drafts, and read retained published revisions.
+- [Bird Email Seeding API](https://apis.io/apis/bird/bird-email-seeding-api/) — Manage automatic seeding settings and the workspace trigger address, read run and source activity, and cancel future seed admissions.
+- [Bird Labels API](https://apis.io/apis/bird/bird-labels-api/) — The workspace's label catalogue. Each label carries a name, a colour and a description of when to apply it.
+- [Bird Quotas API](https://apis.io/apis/bird/bird-quotas-api/) — Organization and workspace resource quotas.
+- [Bird Rate Limits API](https://apis.io/apis/bird/bird-rate-limits-api/) — Organization rate limits.
+- [Bird Sms Messaging Profiles API](https://apis.io/apis/bird/bird-sms-messaging-profiles-api/) — Group the senders, reply numbers, and sending defaults for one SMS program into a messaging profile.
+- [Bird Sms Senders API](https://apis.io/apis/bird/bird-sms-senders-api/) — Manage your workspace's dedicated numbers and alphanumeric senders, including their registration status in each country.
+- [Bird Voice Ring Groups API](https://apis.io/apis/bird/bird-voice-ring-groups-api/) — Ring groups, the sets of workspace users an inbound call rings in the browser phone.
+- [Bird Whatsapp Conversations API](https://apis.io/apis/bird/bird-whatsapp-conversations-api/) — Your WhatsApp conversations: who answers each one, what is unread, when its service window closes, and the messages in it.
 - [Bird Language Detection API](https://apis.io/apis/bird/bird-language-detection-api/) — Language detection operations.
 - [Bird Named Entity Recognition API](https://apis.io/apis/bird/bird-named-entity-recognition-api/) — Named entity recognition operations.
 
@@ -192,36 +206,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Bird Agentic Access](https://apis.io/agentic-access/bird/bird-agentic-access/)
 
-#### JSON Schema (178)
+#### JSON Schema (298)
 
 The data models the API reads and writes.
 
-- [Audience](https://apis.io/schemas/bird/bird-audience/)
-- [AudienceContactsAddRequest](https://apis.io/schemas/bird/bird-audience-contacts-add-request/)
-- [AudienceContactsRemoveRequest](https://apis.io/schemas/bird/bird-audience-contacts-remove-request/)
-- [AudienceCreateRequest](https://apis.io/schemas/bird/bird-audience-create-request/)
-- [AudienceMembershipStatisticsResponse](https://apis.io/schemas/bird/bird-audience-membership-statistics-response/)
-- [AudienceUpdateRequest](https://apis.io/schemas/bird/bird-audience-update-request/)
-- [AvailableNumber](https://apis.io/schemas/bird/bird-available-number/)
-- [AvailableNumberList](https://apis.io/schemas/bird/bird-available-number-list/)
-- [Balance](https://apis.io/schemas/bird/bird-balance/)
-- [CallCreate](https://apis.io/schemas/bird/bird-call-create/)
-- [CallFlowCreate](https://apis.io/schemas/bird/bird-call-flow-create/)
-- [CallFlowList](https://apis.io/schemas/bird/bird-call-flow-list/)
-- [CallFlowResponse](https://apis.io/schemas/bird/bird-call-flow-response/)
-- [CallList](https://apis.io/schemas/bird/bird-call-list/)
-- [CallResponse](https://apis.io/schemas/bird/bird-call-response/)
-- [Channel](https://apis.io/schemas/bird/bird-channel/)
-- [ChannelList](https://apis.io/schemas/bird/bird-channel-list/)
-- [BirdContact](https://apis.io/schemas/bird/bird-contact/)
-- [Contact_2](https://apis.io/schemas/bird/bird-contact-2/)
-- [ContactCreate](https://apis.io/schemas/bird/bird-contact-create/)
-- [ContactCreateRequest](https://apis.io/schemas/bird/bird-contact-create-request/)
-- [ContactList](https://apis.io/schemas/bird/bird-contact-list/)
-- [ContactList_2](https://apis.io/schemas/bird/bird-contact-list-2/)
-- [ContactProperty](https://apis.io/schemas/bird/bird-contact-property/)
-- [ContactPropertyCreateRequest](https://apis.io/schemas/bird/bird-contact-property-create-request/)
-- …and 153 more published on APIs.io
+- [AMBBusinessAccount](https://apis.io/schemas/bird/bird-ambbusiness-account/)
+- [AMBBusinessAccountSubmission](https://apis.io/schemas/bird/bird-ambbusiness-account-submission/)
+- [AMBBusinessAccountSubmissionCreate](https://apis.io/schemas/bird/bird-ambbusiness-account-submission-create/)
+- [AMBChannelSettings](https://apis.io/schemas/bird/bird-ambchannel-settings/)
+- [AMBChannelSettingsUpdate](https://apis.io/schemas/bird/bird-ambchannel-settings-update/)
+- [AMBConversation](https://apis.io/schemas/bird/bird-ambconversation/)
+- [AMBConversationList](https://apis.io/schemas/bird/bird-ambconversation-list/)
+- [AMBConversationTypingRequest](https://apis.io/schemas/bird/bird-ambconversation-typing-request/)
+- [AMBConversationUpdate](https://apis.io/schemas/bird/bird-ambconversation-update/)
+- [AMBInboundStatsByBusinessResponse](https://apis.io/schemas/bird/bird-ambinbound-stats-by-business-response/)
+- [AMBInboundStatsByIntentResponse](https://apis.io/schemas/bird/bird-ambinbound-stats-by-intent-response/)
+- [AMBInboundStatsSummary](https://apis.io/schemas/bird/bird-ambinbound-stats-summary/)
+- [AMBMessage](https://apis.io/schemas/bird/bird-ambmessage/)
+- [AMBMessageEventList](https://apis.io/schemas/bird/bird-ambmessage-event-list/)
+- [AMBMessageList](https://apis.io/schemas/bird/bird-ambmessage-list/)
+- [AMBMessageSendRequest](https://apis.io/schemas/bird/bird-ambmessage-send-request/)
+- [AMBRoutingRule](https://apis.io/schemas/bird/bird-ambrouting-rule/)
+- [AMBRoutingRuleCreate](https://apis.io/schemas/bird/bird-ambrouting-rule-create/)
+- [AMBRoutingRuleList](https://apis.io/schemas/bird/bird-ambrouting-rule-list/)
+- [AMBRoutingRuleUpdate](https://apis.io/schemas/bird/bird-ambrouting-rule-update/)
+- [AMBStatsByErrorCodeResponse](https://apis.io/schemas/bird/bird-ambstats-by-error-code-response/)
+- [AMBStatsByMessageKindResponse](https://apis.io/schemas/bird/bird-ambstats-by-message-kind-response/)
+- [AMBStatsSummary](https://apis.io/schemas/bird/bird-ambstats-summary/)
+- [AMBSuppression](https://apis.io/schemas/bird/bird-ambsuppression/)
+- [AMBSuppressionCreate](https://apis.io/schemas/bird/bird-ambsuppression-create/)
+- …and 273 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -345,18 +359,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.3 |
-| Contract quality | 70.8 |
+| Discoverability | 80.0 |
+| Contract quality | 74.7 |
 | Contract governance | 9.8 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 18.4 |
+| Access clarity | 19.1 |
 
-**Agent readiness 61.5** — agent-ready (gated down from agent-native)
+**Agent readiness 73.0** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -366,21 +380,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
-| Error Semantics | — |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
-| Operation Distinctiveness | mostly (partial credit) |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 23.3** — Telecommunications
 
